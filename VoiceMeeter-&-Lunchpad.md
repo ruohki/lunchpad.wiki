@@ -34,7 +34,7 @@ Set "VoiceMeeter Output" as your default device **AND** default communication de
 - Make sure that on "VoiceMeeter VAIO" only A1 is turned on
 - Make sure that on "VoiceMeeter AUX" only A1 is turned on
 
-#### Section B
+#### Section C
 - Click on "A1" and choose your preferred audio output device
 
 **Preffer ASIO over KS over WDM over MME**
