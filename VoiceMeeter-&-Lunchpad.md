@@ -40,7 +40,7 @@ Set "VoiceMeeter Output" as your default device **AND** default communication de
 **Preffer ASIO over KS over WDM over MME**
 
 5. Open Lunchpad and enter the settings page.
-6. choose "CABLE Output (VB-Audio Virtual Cable)" as your Sound Output. 
+6. choose "CABLE Input(VB-Audio Virtual Cable)" as your Sound Output. 
 7. Check "Push-To-Talk" and set a hotkey combo for that
 8. When creating sound actions wrap those with a "Push-To-Talk" action
 
