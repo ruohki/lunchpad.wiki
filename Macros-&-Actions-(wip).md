@@ -38,17 +38,37 @@ Here is an example on how to run a nodejs script (if node js is installed proper
 ### Hotkey sequence
 
 ### Switch active page
+This action will allow you to switch the whole launchpads surface to another page (i.e. giving you a whole new canvas to play). This gives you almost an unlimited amount of macro buttons to work with.
+
+**You need to create additional pages on the "Pages" tab in the lunchpad settings dialog.**
+
+![Switch Page](https://i.gyazo.com/ffbcb00a84b1a574bb5984bbb1ab5887.png)
 
 ### Flip flop
+The flip flop action is a control-flow node and will alternate between its "A" actions and "B" actions. This will allow you to implement toggle like behavior, for example, mute/unmute your microphone and toggle the button color to red/green.
+
+*Only one flip-flop per macros pressed and released state can be used*
+
+![Flip Flop](https://i.gyazo.com/d2a0f7859b36db40d7a4ef083386f417.png)
 
 ### Push to talk
 
 ### Set button color
+This action will change its owning buttons color to another color (this will change the color you did set up in the appearance tab)
+Can be used to in conjunction with a flip flop to indicate the flip flop state
+
+![SetColor](https://i.gyazo.com/65b05ca0789a0c33cdea65dd90315988.png)
 
 ### Delay
+This action will add a delay of x millisecond to the action chain.
+
+![Delay](https://i.gyazo.com/18e9f70a06714220e9a48c43b60ef4c9.png)
 
 ### Stop ALL macros
+This action will stop ALL running macros.
 
 ### Stop this macro
+This action will only stop the pressed buttons macros. Good for stopping looped sounds when you release a button.
 
 ### Restart this macro
+This action will stop the current buttons macros and will then run the macro again. For example if you want to restart a sound each time you press a button.
