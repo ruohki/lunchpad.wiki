@@ -1,4 +1,4 @@
-# Play audio through microphone
+### Play audio through microphone
 This guide will show you how to play audio into a microphone using Launchpad and Virtual Audio Cable.<br/>
 VAC creates a simple input/output device combo, which allows mixing audio played from Launchpad with your microphone.
 
