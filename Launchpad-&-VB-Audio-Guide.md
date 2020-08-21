@@ -5,7 +5,6 @@ VAC creates a simple input/output device combo, which allows mixing audio played
 ## Step 1 - Install Virtual Audio Cable
 Firstly, you'll need to install VAC which creates one virtual playback device, and one virtual recording device in your PC.<br/>
 Download link can be found [here](https://www.vb-audio.com/Cable/index.htm).<br/>
-![Download button](https://i.imgur.com/jMX91kD.png)
 
 Just follow the installation instructions, and you should end up with two new devices in your "Sound" control panel.
 
